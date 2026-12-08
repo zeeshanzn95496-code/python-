@@ -36,11 +36,18 @@ while True:
         for road in roads:
             if road == ambulance_road:
                 print("Green:", road)
+                time.sleep(5)
+                print("\nYELLOW:", road)
+                time.sleep(4)
+                print("\nRED:", road)
+                time.sleep(2)
             else:
                 print("RED:", road)
 
         time.sleep(Emergency_Time)
+      
         print("emergency phase completed<3")
+       
 
     elif choice == "3":
         print("++++++ TRAFFIC SYSTEM STOPPED  ++++++.")
