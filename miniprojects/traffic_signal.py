@@ -19,6 +19,11 @@ while True:
                 if other_road != road:
                     print("RED:", other_road)
             time.sleep(Normal_Time)
+            print("\nYELLOW:", road)
+            time.sleep(4)
+            print("\nRED:", road)
+        time.sleep(2)
+      
 
     elif choice == "2":
         ambulance_road = input("ENTER AMBULANCE ROAD FIRST WORD IN CAPITAL (North/East/South/West): ").strip().title()
