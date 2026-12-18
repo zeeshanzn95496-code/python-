@@ -20,5 +20,7 @@ class Car:
     def display_Car(self):
         return f"{self.make}  {self.model} {self.engine.horse_power}(hp) {self.wheels[0].size}"
 
-car = Car("ford","mustang",500,10)       
-print(car.display_Car())            
+car1 = Car("ford","mustang",500,10)    
+car2 = Car("Bmw","3-series",600,17)   
+print(car1.display_Car())     
+print(car2.display_Car())       
